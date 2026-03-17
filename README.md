@@ -1,4 +1,4 @@
-This repository is made available for academic non-commercial purposes only. Please check 'COPYING.txt' for license details.
+This repository is made available for academic non-commercial purposes only. Please check 'COPYING.txt.docx' for license details.
 
 # Bulk density prediction
 Predicting Bulk Density by Logging-while-Drilling Data based on ANN Model
